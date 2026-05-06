@@ -1,0 +1,8 @@
+torch==2.5.1+cu124
+transformers==5.7.0
+peft==0.19.1
+datasets==4.8.5
+accelerate==1.13.0
+safetensors==0.7.0
+tqdm==4.67.3
+huggingface_hub==1.13.0
